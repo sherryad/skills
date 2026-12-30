@@ -1,0 +1,6 @@
+# WorkBuddy 预览面板生成的元数据
+*.miora
+
+# 系统 / 编辑器
+Thumbs.db
+.DS_Store
