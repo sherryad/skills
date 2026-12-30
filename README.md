@@ -2,7 +2,7 @@
 
 个人收录的 Agent Skill 集合，当前为 [poteto/pstack](https://github.com/poteto/plugins/tree/main/pstack/skills) 的 skills 快照。
 
-📋 **[SKILLS-清单.md](SKILLS-清单.md)** —— 34 个 skill 的名称、对应功能、调用方式与分类汇总。
+📋 **[SKILLS-清单.md](SKILLS-清单.md)** —— 大白话版：34 个 skill 逐个讲"它干嘛、啥时候叫它"，不堆术语。
 
 ## 内容
 
